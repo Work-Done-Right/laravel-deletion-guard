@@ -14,7 +14,7 @@ trait DiscoversModelRelations
         $cacheKey = config('deletion-guard.cache.prefix').static::class;
 
         return config('deletion-guard.cache.enabled')
-            ? Cache::remember($key, config('deletion-guard.cache.ttl'), fn () => $this->reflectRelations())
+            ? Cache::remember($cacheKey, config('deletion-guard.cache.ttl'), fn () => $this->reflectRelations())
             : $this->reflectRelations();
     }
 

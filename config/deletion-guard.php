@@ -30,4 +30,13 @@ return [
     |--------------------------------------------------------------------------
     */
     'allow_force_delete' => true,
+
+    /*
+    |--------------------------------------------------------------------------
+    | Include Count in Messages
+    |--------------------------------------------------------------------------
+    | When enabled, error messages will include the count of related records.
+    | Example: "Cannot delete due to related posts. (5 records)"
+    */
+    'include_count' => true,
 ];
