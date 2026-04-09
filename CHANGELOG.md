@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-deletion-guard` will be documented in this file.
 
+## Laravel 13 sypport - 2026-04-09
+
+Adding support for Laravel 13
+
 ## v1.0.0 - 2026-01-31
 
 ### What's Changed
